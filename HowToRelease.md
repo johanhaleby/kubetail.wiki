@@ -15,3 +15,19 @@ class MyBashScripts < Formula
   end
 end
 ```
+
+for example:
+
+```ruby
+class Kubetail < Formula
+  desc "Tail/follow logs from multiple Kubernetes pods at the same time. This is the same as running 'kubectl logs -f' but for multiple pods."
+  homepage "https://github.com/johanhaleby/kubetail"
+  url "https://github.com/johanhaleby/kubetail/archive/1.0.0.tar.gz"
+  version "1.0.0"
+  sha256 "651da64bc3b57c2a9d37dbc4af7e28ddb7903eb3b8965e5efeef0ab6cc97f3e8"
+
+  def install
+    bin.install 'kubetail'
+  end
+end
+```
