@@ -8,10 +8,9 @@
 2. Update the [kubetail.rb](https://github.com/johanhaleby/homebrew-kubetail/blob/master/kubetail.rb) (see also [How to Create and Maintain a Tap](https://github.com/Homebrew/brew/blob/master/docs/How-to-Create-and-Maintain-a-Tap.md))
   1. Point to the latest released version
   2. To generate a sha do:
-    ```bash
+
     $ wget https://github.com/johanhaleby/kubetail/archive/1.1.0.tar.gz
     $ shasum -a 256 1.1.0.tar.gz
-    ```
 
 ## Non-tap release:
 
