@@ -13,7 +13,7 @@
     `$ wget https://github.com/johanhaleby/kubetail/archive/1.1.0.tar.gz`
     
     `$ shasum -a 256 1.1.0.tar.gz`
-4. Updated the version number in the [kubetail](https://github.com/johanhaleby/kubetail/blob/master/kubetail) again but this time add the `-SNAPSHOT`.
+4. Update the version number in the [kubetail](https://github.com/johanhaleby/kubetail/blob/master/kubetail) again but this time add the `-SNAPSHOT`.
 
 ## Non-tap release:
 
