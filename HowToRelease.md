@@ -1,17 +1,19 @@
 # Homebrew
 
-1. Create a release using [github-release](https://github.com/aktau/github-release), for example:
+1. Update the version in the [kubetail](https://github.com/johanhaleby/kubetail/blob/master/kubetail) file and remove the `-SNAPSHOT`.
+2. Create a release using [github-release](https://github.com/aktau/github-release), for example:
 
 	```bash
 	$ GITHUB_TOKEN=<github release token> github-release release --user johanhaleby --repo kubetail --tag 1.1.0 --name "Kubetail 1.1.0" --description "Next minor version"
 	```
-2. Update the [kubetail.rb](https://github.com/johanhaleby/homebrew-kubetail/blob/master/kubetail.rb) at the [homebrew-kubetail](https://github.com/johanhaleby/homebrew-kubetail) project  (see also [How to Create and Maintain a Tap](https://github.com/Homebrew/brew/blob/master/docs/How-to-Create-and-Maintain-a-Tap.md))
+3. Update the [kubetail.rb](https://github.com/johanhaleby/homebrew-kubetail/blob/master/kubetail.rb) at the [homebrew-kubetail](https://github.com/johanhaleby/homebrew-kubetail) project  (see also [How to Create and Maintain a Tap](https://github.com/Homebrew/brew/blob/master/docs/How-to-Create-and-Maintain-a-Tap.md))
   1. Point to the latest released version
   2. To generate a sha do:
     
     `$ wget https://github.com/johanhaleby/kubetail/archive/1.1.0.tar.gz`
     
     `$ shasum -a 256 1.1.0.tar.gz`
+4. Updated the version number in the [kubetail](https://github.com/johanhaleby/kubetail/blob/master/kubetail) again but this time add the `-SNAPSHOT`.
 
 ## Non-tap release:
 
