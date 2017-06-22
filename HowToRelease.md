@@ -4,7 +4,7 @@
 2. Create a release using [github-release](https://github.com/aktau/github-release), for example:
 
 	```bash
-	$ GITHUB_TOKEN=<github release token> github-release release --user johanhaleby --repo kubetail --tag 1.1.0 --name "Kubetail 1.1.0" --description "Next minor version"
+	$ GITHUB_TOKEN=<github release token> github-release release --user johanhaleby --repo kubetail --tag 1.1.0 --name "Kubetail 1.1.0" --description "Kubetail 1.1.0"
 	```
 3. Update the [kubetail.rb](https://github.com/johanhaleby/homebrew-kubetail/blob/master/kubetail.rb) at the [homebrew-kubetail](https://github.com/johanhaleby/homebrew-kubetail) project  (see also [How to Create and Maintain a Tap](https://github.com/Homebrew/brew/blob/master/docs/How-to-Create-and-Maintain-a-Tap.md))
     1. Point to the latest released version
