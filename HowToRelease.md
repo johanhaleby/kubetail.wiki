@@ -11,8 +11,7 @@
     2. To generate a sha do:
 
      ```bash
-     $ wget https://github.com/johanhaleby/kubetail/archive/1.1.0.tar.gz    
-     $ shasum -a 256 1.1.0.tar.gz
+     $ curl https://github.com/johanhaleby/kubetail/archive/1.1.0.tar.gz -fsSL | shasum -a 256
      ```
     
 4. Update the version number in the [kubetail](https://github.com/johanhaleby/kubetail/blob/master/kubetail) again but this time add the `-SNAPSHOT`.
